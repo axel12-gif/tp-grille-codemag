@@ -22,3 +22,37 @@ C1.
             <td>Très très large</td> <td>xxl</td> <td>1400px</td> 
         </tr>
     </table>
+    Partie H:
+    <main>
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-12 col-md-7">
+        <div class="bloc">Programme</div>
+      </div>
+      <div class="col-xs-12 col-md-5">
+        <div class="bloc">Horaires</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="bloc">Salle 1</div>
+      </div>
+      <div class="col-md-6">
+        <div class="bloc">Salle 2</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-8 col-md-offset-2">
+        <div class="bloc">Inscription</div>
+      </div>
+    </div>
+    <div class="row">
+      <div class="col-md-4 col-md-push-8">
+        <div class="bloc">Plan</div>
+      </div>
+      <div class="col-md-8 col-md-pull-4">
+        <div class="bloc">Adresse</div>
+      </div>
+    </div>
+  </div>
+</main>
